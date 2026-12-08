@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment — NEVER commit real tokens
+.env
+
+# Runtime data — stays on server
+data/*.json
+!data/.keep
+
+# Editor / tool folders
+.vs/
+.claude/
+*.js.map

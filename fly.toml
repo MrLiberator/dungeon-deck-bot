@@ -1,0 +1,19 @@
+app = 'dungeon-deck-bot'
+primary_region = 'fra'
+
+[build]
+
+[processes]
+  app = "node dist/bot.js"
+
+[env]
+  NODE_ENV = "production"
+
+[[mounts]]
+  source = "bot_data"
+  destination = "/app/data"
+
+[[vm]]
+  memory = '512mb'
+  cpu_kind = 'shared'
+  cpus = 1
