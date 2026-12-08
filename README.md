@@ -2,6 +2,28 @@
 
 A single-player, turn-based solitaire card dungeon crawler playable directly in Telegram. Built with **Telegraf v4** + **TypeScript**, deployed on **Fly.io**.
 
+<!-- TODO: bot link (@username) and a short gameplay video/GIF -->
+
+## Highlights
+
+- **In-app payments with Telegram Stars (XTR).** The bot sends an invoice for the smallest pack needed. Once payment goes through, the paid feature runs on its own.
+- **Move solver.** It scores every possible move and powers the paid "Hint" and "Auto-play" features. Auto-play is turned off in daily mode so the leaderboard stays fair.
+- **Three game modes:**
+  - Normal;
+  - Daily: a fixed seed and a shared leaderboard;
+  - Abyss: an endless deck.
+- **Progression:**
+  - player profiles with a rank and a playstyle classification;
+  - a weekly reward strip and an ability shop;
+  - global, daily and per-chat leaderboards.
+- **Works in group chats:**
+  - each player gets their own session in the group;
+  - only the owner of a game can press its buttons;
+  - the game lives in one pinned message, edited in place so the chat doesn't fill up;
+  - an AFK timeout ends idle runs.
+- **Two languages:** Ukrainian and English.
+- **Size:** ~6,400 lines of TypeScript, ESLint, a Docker image, and a persistent volume on Fly.io for player data.
+
 ---
 
 ## Stack
@@ -207,3 +229,9 @@ Telegram bots can't set an avatar via code. To set yours:
 
 1. Open `@BotFather`
 2. `/setuserpic` → choose your bot → upload your image
+
+---
+
+## Author
+
+Denys Sydoruk, Computer Science student at the University of Opole. GitHub: [MrLiberator](https://github.com/MrLiberator)
